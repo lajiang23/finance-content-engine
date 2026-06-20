@@ -1,0 +1,50 @@
+<!--
+  封面模板 — 第 1 页
+  大标题 + 副标题 + 金色点缀线 + 系列标签
+-->
+<div class="page" style="width:600px;height:760px;position:relative;padding:60px 48px 0;display:flex;flex-direction:column;justify-content:center;">
+
+  <!-- 系列标签 -->
+  <div style="margin-bottom:24px;">
+    <span style="display:inline-block;padding:4px 12px;border:1px solid #d4a853;border-radius:4px;font-size:11px;color:#d4a853;letter-spacing:2px;text-transform:uppercase;">
+      {{ cover.seriesTag }}
+    </span>
+  </div>
+
+  <!-- 主标题 -->
+  <h1 style="font-family:'Noto Serif SC',serif;font-size:52px;font-weight:700;color:#e8ebf2;line-height:1.2;margin:0 0 16px 0;letter-spacing:2px;">
+    {{ cover.mainTitle }}
+  </h1>
+
+  <!-- 金色点缀线 -->
+  <div class="gold-line" style="margin:0 0 24px 0;"></div>
+
+  <!-- 副标题 -->
+  <p style="font-size:20px;color:#d4a853;margin:0 0 16px 0;font-weight:500;">
+    {{ cover.subtitle }}
+  </p>
+
+  <!-- 吸引语 -->
+  <p style="font-size:15px;color:#9ca3b8;margin:0;line-height:1.6;max-width:420px;">
+    {{ cover.tagline }}
+  </p>
+
+  <!-- 底部装饰 — 人设标识 -->
+  <div style="position:absolute;bottom:60px;right:48px;text-align:right;">
+    <span style="font-size:10px;color:#5c647c;letter-spacing:1px;">
+      {% if persona == 'value' %}价值投资派
+      {% elif persona == 'technical' %}技术分析派
+      {% elif persona == 'macro' %}宏观解读派
+      {% else %}散户实战派
+      {% endif %}
+    </span>
+  </div>
+
+</div>
+
+<!-- 底部导航栏 -->
+<div class="nav-bar">
+  <span class="left">{{ brand_name or '财经内容引擎' }}</span>
+  <span class="center">1 / 6</span>
+  <span class="right">{{ author_name or '作者' }}</span>
+</div>

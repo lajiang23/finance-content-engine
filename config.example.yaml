@@ -1,0 +1,32 @@
+# ============================================
+# 财经内容引擎 — 用户配置文件（示例）
+# 复制此文件为 config.yaml 并填入你的信息
+# ============================================
+
+ai:
+  provider: deepseek
+  deepseek_api_key: "sk-你的key"
+  claude_api_key: ""
+
+brand:
+  name: "你的品牌名"
+  author: "你的作者名"
+  website: ""
+
+style:
+  primary_color: "#d4a853"
+  accent_color: "#3b82f6"
+  bg_color: "#0b0f1a"
+  font_heading: "Noto Serif SC"
+  font_body: "PingFang SC"
+
+default_persona: value
+
+demo_topics:
+  - "ROE"
+  - "PE 市盈率"
+  - "股息率"
+  - "价值投资入门"
+  - "美联储降息"
+
+platform: xiaohongshu

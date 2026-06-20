@@ -1,0 +1,113 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Dark Financial Intelligence 风格全局变量 */
+:root {
+  --bg-deep: #0b0f1a;
+  --bg-card: #111625;
+  --bg-surface: #181f30;
+  --gold: #d4a853;
+  --blue: #3b82f6;
+  --text-primary: #e8ebf2;
+  --text-secondary: #9ca3b8;
+  --text-muted: #5c647c;
+  --green: #22c55e;
+  --red: #ef4444;
+  --font-heading: 'Noto Serif SC', serif;
+  --font-body: 'PingFang SC', 'Noto Sans SC', 'Microsoft YaHei', sans-serif;
+  --font-mono: 'JetBrains Mono', 'Consolas', monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg-deep);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* 填空标记高亮 */
+.fill-blank {
+  color: #f59e0b;
+  background: rgba(245, 158, 11, 0.1);
+  padding: 2px 6px;
+  border-radius: 4px;
+  cursor: text;
+  font-style: italic;
+}
+
+/* 金色点缀线 */
+.gold-line {
+  width: 40px;
+  height: 2px;
+  background: var(--gold);
+}
+
+/* 卡片样式（用于预览） */
+.card-highlight {
+  background: linear-gradient(135deg, #1a1f35 0%, #1e2540 100%);
+  border-left: 3px solid var(--gold);
+}
+
+.card-normal {
+  background: var(--bg-card);
+  border: 1px solid #1e2a3a;
+}
+
+.card-tip {
+  background: #111f1a;
+  border-left: 3px solid var(--green);
+}
+
+.card-blue {
+  background: #111a2e;
+  border-left: 3px solid var(--blue);
+}
+
+.card-green {
+  background: #111f1a;
+  border-left: 3px solid var(--green);
+}
+
+.card-warning {
+  background: #1f1a11;
+  border-left: 3px solid #f59e0b;
+}
+
+.card-danger {
+  background: #1f1115;
+  border-left: 3px solid var(--red);
+}
+
+/* 滚动条暗色主题 */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-deep);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--text-muted);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-secondary);
+}
+
+/* shadcn/ui 暗色覆盖 */
+@layer base {
+  body {
+    @apply bg-bg-deep text-text-primary;
+  }
+}

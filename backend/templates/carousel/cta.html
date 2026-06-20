@@ -1,0 +1,54 @@
+<!--
+  CTA 结尾模板 — 第 6 页
+  总结金句 + 下期预告 + 话题标签
+-->
+<div class="page" style="width:600px;height:760px;position:relative;padding:60px 48px 0;display:flex;flex-direction:column;justify-content:center;">
+
+  <!-- 总结金句 -->
+  <div style="margin-bottom:32px;">
+    <span style="font-size:10px;color:#5c647c;text-transform:uppercase;letter-spacing:2px;">SUMMARY</span>
+    <h2 style="font-family:'Noto Serif SC',serif;font-size:32px;font-weight:700;color:#d4a853;margin:8px 0 0 0;line-height:1.3;">
+      {{ cta.ctaTitle }}
+    </h2>
+    <div class="gold-line" style="margin:12px 0 0 0;"></div>
+  </div>
+
+  <!-- 总结正文 -->
+  <p style="font-size:15px;color:#9ca3b8;line-height:1.8;margin:0 0 32px 0;white-space:pre-line;">
+    {{ cta.ctaBody }}
+  </p>
+
+  <!-- 话题标签 -->
+  <div style="margin-bottom:24px;">
+    {% for tag in cta.tags %}
+    <span class="tag">{{ tag }}</span>
+    {% endfor %}
+  </div>
+
+  <!-- 下期预告 -->
+  <div style="background:#111625;border:1px solid #1e2a3a;border-radius:8px;padding:16px 20px;">
+    <span style="font-size:10px;color:#5c647c;text-transform:uppercase;letter-spacing:2px;">下期预告</span>
+    <p style="font-size:15px;color:#e8ebf2;margin:6px 0 0 0;">
+      {{ cta.nextPreview }}
+    </p>
+  </div>
+
+  <!-- 人设标识 -->
+  <div style="position:absolute;bottom:60px;right:48px;text-align:right;">
+    <span style="font-size:10px;color:#5c647c;letter-spacing:1px;">
+      {% if persona == 'value' %}📊 价值投资派
+      {% elif persona == 'technical' %}📈 技术分析派
+      {% elif persona == 'macro' %}🏛️ 宏观解读派
+      {% else %}💪 散户实战派
+      {% endif %}
+    </span>
+  </div>
+
+</div>
+
+<!-- 底部导航栏 -->
+<div class="nav-bar">
+  <span class="left">{{ brand_name or '财经内容引擎' }}</span>
+  <span class="center">6 / 6</span>
+  <span class="right">{{ author_name or '作者' }}</span>
+</div>
